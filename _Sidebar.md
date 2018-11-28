@@ -1,4 +1,4 @@
 
-# List of Examples
+# Documentation
 
 * [myEx](http://htmlpreview.github.io/?https://github.com/udcm-su/heat-diffusion-1D/blob/Developer/Examples/New.html)
