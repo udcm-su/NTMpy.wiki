@@ -1,4 +1,4 @@
 
 # Documentation
 
-* [GettingStarted](https://htmlpreview.github.io/?https://github.com/udcm-su/heat-diffusion-1D/blob/Developer/Examples/GettingStarted2.html)
+* [GettingStarted](https://htmlpreview.github.io/?https://github.com/udcm-su/heat-diffusion-1D/blob/Developer/Examples/GettingStarted3.html)
