@@ -3,7 +3,7 @@
 
 * [Getting Started](https://nbviewer.jupyter.org/github/udcm-su/heat-diffusion-1D/blob/master/Examples/GettingStarted4.ipynb)
 
-* [Object Properties](https://htmlpreview.github.io/?https://github.com/udcm-su/heat-diffusion-1D/blob/Developer/Examples/Properties.html)
+* [Object Properties](https://nbviewer.jupyter.org/github/udcm-su/heat-diffusion-1D/blob/master/Examples/Properties1.ipynb)
 
 * [Modify initial- and boundary conditions](https://nbviewer.jupyter.org/github/udcm-su/heat-diffusion-1D/blob/master/Examples/BCN1.ipynb)
 
