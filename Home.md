@@ -3,7 +3,7 @@
 On the sidebar one can find explanatory example sessions which explain how the heat-diffusion-1D software can be used. 
 We recommend to take a look at the [GettingStarted](https://htmlpreview.github.io/?https://github.com/udcm-su/heat-diffusion-1D/blob/Developer/Examples/GettingStarted3.html) example first in order to get an idea how the flow of the program works, how the input should be given to the program. 
 
-If one wants to use the software in a more specific way, we recommend taking a look to on the [Object Properties](https://htmlpreview.github.io/?https://github.com/udcm-su/heat-diffusion-1D/blob/Developer/Examples/Properties.html) page. 
+If one wants to use the software in a more specific way, we recommend taking a look to on the [Object Properties](https://nbviewer.jupyter.org/github/udcm-su/heat-diffusion-1D/blob/master/Examples/Properties1.ipynb) page. 
 
 We will also create a page with an explanatory guide, which lays out the mathematical backbone of our solver. 
 
