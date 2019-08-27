@@ -11,7 +11,7 @@
 
 * [Multi Pulse Excitation](https://nbviewer.jupyter.org/github/udcm-su/heat-diffusion-1D/blob/master/Examples/MultiPulse1.ipynb)
 
-* [Absorption via Transfer Matrix Method](https://nbviewer.jupyter.org/github/udcm-su/heat-diffusion-1D/blob/master/Examples/Comparison2.ipynb)
+* [Absorption via Transfer Matrix Method](https://nbviewer.jupyter.org/github/udcm-su/heat-diffusion-1D/blob/master/Examples/Comparison3.ipynb)
 
 
 
