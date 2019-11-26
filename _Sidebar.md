@@ -14,7 +14,7 @@
 
 * [3-Temperature Model](https://nbviewer.jupyter.org/github/udcm-su/NTMpy/blob/master/Examples/3TmNickel.ipynb)
 
-* [Absorption via Transfer Matrix Method](https://nbviewer.jupyter.org/github/udcm-su/NTMpy/blob/master/Examples/Comparison3.ipynb)
+* [Absorption via Transfer Matrix Method](https://nbviewer.jupyter.org/github/udcm-su/NTMpy/blob/master/Examples/Comparison4.ipynb)
 
 
 
