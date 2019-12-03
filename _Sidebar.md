@@ -16,6 +16,8 @@
 
 * [Absorption via Transfer Matrix Method](https://nbviewer.jupyter.org/github/udcm-su/NTMpy/blob/master/Examples/Comparison4.ipynb)
 
+* [Considering the substrate](https://nbviewer.jupyter.org/github/udcm-su/NTMpy/blob/master/Examples/Substrate.ipynb)
+
 
 
 
