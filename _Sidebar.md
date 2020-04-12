@@ -10,7 +10,7 @@
 
 * [Custom time source](https://nbviewer.jupyter.org/github/udcm-su/NTMpy/blob/master/Examples/CostumTimePulse2.ipynb)
 
-* [Multi Pulse Excitation](https://nbviewer.jupyter.org/github/udcm-su/NTMpy/blob/master/Examples/CostumTimePulse2.ipynb)
+* [Multi Pulse Excitation](https://github.com/udcm-su/NTMpy/blob/master/Examples/MultiPulse2.ipynb)
 
 * [3-Temperature Model](https://nbviewer.jupyter.org/github/udcm-su/NTMpy/blob/master/Examples/3TmNickel.ipynb)
 
